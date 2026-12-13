@@ -2,27 +2,27 @@
 class Welcome < Formula
   desc "Configurable terminal greeting with native system and network statistics"
   homepage "https://github.com/Dakka11/welcome"
-  version "0.1.1"
+  version "0.1.2"
 
   on_macos do
     on_arm do
-      url "https://github.com/Dakka11/welcome/releases/download/v0.1.1/welcome_0.1.1_darwin_arm64.tar.gz"
-      sha256 "67b516c0eeae2e6ef160e213fd3f87eb8db679a018d2a323c3775e5224cb1582"
+      url "https://github.com/Dakka11/welcome/releases/download/v0.1.2/welcome_0.1.2_darwin_arm64.tar.gz"
+      sha256 "e5a49476bc5e4bb752d92b868c73504493767aa163e10d2e6b0b097577a6924d"
     end
     on_intel do
-      url "https://github.com/Dakka11/welcome/releases/download/v0.1.1/welcome_0.1.1_darwin_amd64.tar.gz"
-      sha256 "4702a38bd9c61097266005071db43d2e131ecf13d85a2e04eccd431e7b64b097"
+      url "https://github.com/Dakka11/welcome/releases/download/v0.1.2/welcome_0.1.2_darwin_amd64.tar.gz"
+      sha256 "d26fac232814ae3a7cc88602eb9e088cf4b935954d47de05938549469eab87fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Dakka11/welcome/releases/download/v0.1.1/welcome_0.1.1_linux_arm64.tar.gz"
-      sha256 "192efaa3af2bf24065b2404d1b3ccea8426f2dafebd80f4d339a041fea204cdb"
+      url "https://github.com/Dakka11/welcome/releases/download/v0.1.2/welcome_0.1.2_linux_arm64.tar.gz"
+      sha256 "87075dd9cc69b35a49e150dcdc959fbbdcf106aff0ef425cf817c8aca56925ec"
     end
     on_intel do
-      url "https://github.com/Dakka11/welcome/releases/download/v0.1.1/welcome_0.1.1_linux_amd64.tar.gz"
-      sha256 "24fe9e07e021765fa126c3e14adaea22cc1ffac0361e09ac89416704416ac343"
+      url "https://github.com/Dakka11/welcome/releases/download/v0.1.2/welcome_0.1.2_linux_amd64.tar.gz"
+      sha256 "91bd09b57d3aa1ef486d71f30783b177660d71ee1391968182087d5aea4c5dbd"
     end
   end
 
